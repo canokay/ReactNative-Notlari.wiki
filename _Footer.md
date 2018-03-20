@@ -1,1 +1,1 @@
-Footer
+Can Okay React Native Notları :https://github.com/canokay/ReactNative-Notlari 👍 
