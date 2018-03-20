@@ -1,4 +1,4 @@
-## Header Bileşeni oluşturma
+# Header Bileşeni oluşturma
 
 1. src folderı oluştur.
 2. src/components folderı oluştur.
@@ -57,5 +57,38 @@ const App = () => (
 ``` 
 
 ***
+# Style oluşturma
+
+syles const açın.
+### header.js
+``` javascript
+const styles = {
+  textStyle: {
+    fontSize: 20
+  }
+};
+``` 
+1. Yöntem `<Text>` bloğuna style ekleyin.
+``` javascript
+const Header = () => {
+
+  return (
+      <Text style={styles.textStyle}> Örnek </Text>
+  );
+};
+``` 
+2. Yöntem tek styles kodu yazmak
+
+``` javascript
+const Header = () => {
+  const { textStyle } = styles;
+  return (
+      <Text style={textStyle}> {headerText} </Text>
+      );
+};
+``` 
+
+***
+
 
 
