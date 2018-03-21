@@ -34,15 +34,40 @@ const Header = () => {
 
 # View oluşturma
 View'u Import edin.
+## header.js
 ``` javascript
 import { Text, View } from 'react-native';
 ``` 
-
+Textboxu view içine alın.
 ## header.js
 ``` javascript
  return (
-    <View style={viewStyle}>
+    <View>
       <Text style={textStyle}> Anasayfa </Text>
     </View>
   );
 };
+```
+
+View'u style özellikleri verin.
+
+``` javascript
+const styles = {
+  viewStyle: {
+    backgroundColor: '#f8f8f8',
+    height: 60,
+    justifyContent: 'center',
+    alignItems: 'center',
+    paddingTop: 15,
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.2,
+  }
+};
+``` 
+
+View'a style verin
+``` javascript
+<View style={viewStyle}>
+      <Text style={textStyle}> Anasayfa </Text>
+    </View>
+``` 
