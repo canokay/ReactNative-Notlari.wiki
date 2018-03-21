@@ -2,7 +2,7 @@
 
 1. src folderı oluştur.
 2. src/components folderı oluştur.
-3. src/components/Header.js header.js'i oluştur.
+3. src\components\Header.js header.js'i oluştur.
 
 ### header.js
 #### Import satırları
