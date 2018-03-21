@@ -71,7 +71,7 @@ class Liste extends Component {
 ## Config etmek
 
 ***
-6. Network Request framework kurmak
+6. Network Request framework kur.
 * NPM Terminalini açın.
 * Proje dizilimine gidin.
 * Terminale `npm install --save axios` yazıp indirin.
@@ -92,7 +92,7 @@ class Liste extends Component {
 ```
 Böylelikle Json data urlimizdeki datalara ulaşmış oluruz.
 
-8. Dataları fecth bir şekilde çekin.
+8. Dataları çekmek için state 
 
 ``` javascript
 class Liste extends Component {
