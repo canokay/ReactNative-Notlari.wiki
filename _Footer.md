@@ -1,1 +1,1 @@
-Can Okay React Native Notları :https://github.com/canokay/ReactNative-Notlari 👍 
+Can Okay React Native Notları :https://github.com/canokay/ReactNative-Notlari 
