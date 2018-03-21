@@ -37,3 +37,6 @@ const App = () => (
     <Header headerText={'Anasayfa'} />
   </View>
 ```
+
+***
+04 Dinamik Header Basligi Olusturmak: https://github.com/canokay/ReactNative-Notlari/tree/master/04-Dynamic-Header-Title/ornek
