@@ -71,3 +71,6 @@ View'a style verin
       <Text style={textStyle}> Anasayfa </Text>
     </View>
 ``` 
+
+***
+03 Bilesene Style Olusturma Dosyaları: https://github.com/canokay/ReactNative-Notlari/tree/master/03-Creating-Styles-for-Components/ornek
