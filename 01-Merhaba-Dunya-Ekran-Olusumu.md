@@ -40,3 +40,7 @@ export default class App extends Component<Props> {
 ``` javascript
 AppRegistry.registerComponent('ornekproje', () => App);
 ```
+
+
+***
+01 Merhaba Dunya Ekran Olusumu Dosyaları: https://github.com/canokay/ReactNative-Notlari/tree/master/01-HelloWorld/ornek
