@@ -89,7 +89,7 @@ const Header = () => {
 ``` 
 
 ***
-
+02 Header Bileseni Olan App Olusturma Dosyaları: https://github.com/canokay/ReactNative-Notlari/tree/master/02-Add-an-External-Component/ornek
 
 
 
