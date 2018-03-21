@@ -83,7 +83,7 @@ const Header = () => {
 const Header = () => {
   const { textStyle } = styles;
   return (
-      <Text style={textStyle}> {headerText} </Text>
+      <Text style={textStyle}> Anasayfa </Text>
       );
 };
 ``` 
