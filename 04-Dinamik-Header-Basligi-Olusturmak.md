@@ -39,4 +39,4 @@ const App = () => (
 ```
 
 ***
-04 Dinamik Header Basligi Olusturmak: https://github.com/canokay/ReactNative-Notlari/tree/master/04-Dynamic-Header-Title/ornek
+04 Dinamik Header Basligi Olusturmak dosyaları: https://github.com/canokay/ReactNative-Notlari/tree/master/04-Dynamic-Header-Title/ornek
