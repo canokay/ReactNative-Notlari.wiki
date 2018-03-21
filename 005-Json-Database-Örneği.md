@@ -81,6 +81,8 @@ class Liste extends Component {
 import axios from 'axios';
 ``` 
 
+7. Liste class'ına axios ekleyin.
+
 ``` javascript
 class Liste extends Component {
   componentWillMount() {
@@ -90,3 +92,13 @@ class Liste extends Component {
 ```
 Böylelikle Json data urlimizdeki datalara ulaşmış oluruz.
 
+8. Dataları fecth bir şekilde çekin.
+
+``` javascript
+class Liste extends Component {
+  state = { data: [] };
+  componentWillMount() {
+    axios.get('https://rallycoding.herokuapp.com/api/music_albums')
+    .then(response => this.setState({ data: response.data }));
+  }
+```
