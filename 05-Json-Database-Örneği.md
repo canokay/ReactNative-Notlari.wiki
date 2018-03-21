@@ -107,11 +107,11 @@ class Liste extends Component {
 ``` javascript
  renderData() {
     return this.state.data.map((responseData, Id) =>
-    <Detay key={Id} data={responseData} />
+    <Text 
   );
 ``` 
 
-Ana renderımıza renderData()yı ekliyoruz `{this.renderData()}` 
+10. Ana renderımıza renderData()yı ekliyoruz `{this.renderData()}` 
 ``` javascript
 render() {
     console.log('gelen data ' + this.state);
@@ -122,4 +122,36 @@ render() {
       </ScrollView>
     );
   }
+``` 
+
+***
+# Timeline'daki postları oluşturma Detay.js
+11. Timeline için gerekli importları yaz:
+## Detay.js
+``` javascript
+import React from 'react';
+import { Text, View, Image, Linking } from 'react-native';
+import Button from './Button';
+``` 
+12. Consrati yazın.
+``` javascript
+const Detay = (props) => {
+  const { 
+  return (
+      <Text>{props.data.title} </Text>
+
+    );
+};
+```
+13. Liste.js'e import et.
+## Liste.js
+``` javascript
+import Detay from './Detay';
+``` 
+14. return ile gönderdiğimiz title datalarını
+``` javascript
+ renderData() {
+    return this.state.data.map((responseData, Id) =>
+    <Text>
+  );
 ``` 
