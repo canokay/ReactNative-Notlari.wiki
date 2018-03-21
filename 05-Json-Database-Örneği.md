@@ -125,13 +125,22 @@ render() {
   }
 ``` 
 
+10.2. Text'e id verin.
+``` javascript
+ renderData() {
+    return this.state.data.map((responseData, Id) =>
+    <Detay key={Id} data={responseData} />
+  );
+  }
+``` 
+
 ***
 # Timeline'daki postları oluşturma Detay.js
 11. Timeline için gerekli importları yaz:
 ## Detay.js
 ``` javascript
 import React from 'react';
-import { Text, View, Image, Linking } from 'react-native';
+import { Text, View, } from 'react-native';
 import Button from './Button';
 ``` 
 12. Consrati yazın.
@@ -143,16 +152,28 @@ const Detay = (props) => {
 
     );
 };
+
+export default Detay;
 ```
-13. Liste.js'e import et.
+
+13. Gönderilecek title'ı componente ekle.
+
+``` javascript
+const Detay = (props) => {
+  return(
+    <Text>{props.data.title}</Text>
+  );
+};
+```
+14. Liste.js'e import et.
 ## Liste.js
 ``` javascript
 import Detay from './Detay';
 ``` 
-14. return ile gönderdiğimiz title datalarını
+15. return ile gönderdiğimiz title datalarını Detay.js ile göndermek için renderData() metoduna gönderin.
 ``` javascript
- renderData() {
+renderData() {
     return this.state.data.map((responseData, Id) =>
-    <Text>
+    <Detay key={Id} data={responseData} />
   );
 ``` 
