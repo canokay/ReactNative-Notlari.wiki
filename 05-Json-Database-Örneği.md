@@ -107,8 +107,9 @@ class Liste extends Component {
 ``` javascript
  renderData() {
     return this.state.data.map((responseData, Id) =>
-    <Text 
+    <Text> responseData.title </Text>
   );
+}
 ``` 
 
 10. Ana renderımıza renderData()yı ekliyoruz `{this.renderData()}` 
