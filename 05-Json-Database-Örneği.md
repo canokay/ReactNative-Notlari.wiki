@@ -92,7 +92,7 @@ class Liste extends Component {
 ```
 Böylelikle Json data urlimizdeki datalara ulaşmış oluruz.
 
-8. Dataları çekmek için state 
+8. Dataları çekmek için classa `state = { data: [] };` ekleyin
 
 ``` javascript
 class Liste extends Component {
@@ -102,3 +102,24 @@ class Liste extends Component {
     .then(response => this.setState({ data: response.data }));
   }
 ```
+9. Title datasını render etmek için renderData() metodunu açın.
+
+``` javascript
+ renderData() {
+    return this.state.data.map((responseData, Id) =>
+    <Detay key={Id} data={responseData} />
+  );
+``` 
+
+Ana renderımıza renderData()yı ekliyoruz `{this.renderData()}` 
+``` javascript
+render() {
+    console.log('gelen data ' + this.state);
+    console.log('render');
+    return (
+      <ScrollView style={{ marginTop: 5 }}>
+        {this.renderData()}
+      </ScrollView>
+    );
+  }
+``` 
