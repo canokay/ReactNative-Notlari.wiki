@@ -1,0 +1,92 @@
+1. src\components\ klasörde Liste.js component'ini oluşturun.
+
+## Liste.js
+``` javascript
+import React from 'react';
+import {
+  Text,
+  View
+} from 'react-native';
+
+const Header = () => {
+  return (
+    <View>
+      <Text> Örnek Proje Liste Sayfası </text>
+
+    </view>
+  );
+
+}
+```
+
+2. App.js'e List.js'i import edin.
+## App.js
+``` javascript
+import Liste from './src/components/Liste';
+```
+
+3. const App'e `<Liste />` ekleyin. Hata almamak için `<View> </View>` tagı ekleyin ve View tagını import edin.
+``` javascript
+import Liste from './src/components/Liste';
+
+const App = () => (
+  <View>
+    <Header headerText={'Anasayfa'} />
+    <Liste />
+  </View>
+);
+```
+***
+4. Liste.js e json servisine bağlanmak için Component'ı import edin.
+``` javascript
+import React, { Component } from 'react';
+``` 
+5. const u classa çevirin.
+### const
+``` javascript
+const Header = () => {
+  return (
+    <View>
+      <Text> Örnek Proje Liste Sayfası </text>
+
+    </view>
+  );
+
+}
+``` 
+### class a çevrilmiş hali
+``` javascript
+class Liste extends Component {
+  render() {
+    return(
+      <View>
+        <Text> Örnek Proje Liste Sayfası </text>
+      </view>
+    );
+  }
+}
+``` 
+
+***
+## Config etmek
+
+***
+6. Network Request framework kurmak
+* NPM Terminalini açın.
+* Proje dizilimine gidin.
+* Terminale `npm install --save axios` yazıp indirin.
+* Liste.js içine axiosu import edin
+
+``` javascript
+import axios from 'axios';
+``` 
+
+``` javascript
+class Liste extends Component {
+  componentWillMount() {
+    axios.get('https://rallycoding.herokuapp.com/api/music_albums')
+    .then(response => this.setState({ data: response.data }));
+  }
+```
+Böylelikle Json data urlimizdeki datalara ulaşmış oluruz.
+
