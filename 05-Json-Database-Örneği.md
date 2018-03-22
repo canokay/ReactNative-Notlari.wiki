@@ -326,3 +326,27 @@ return (
         {this.renderData()}
       </ScrollView>
 ``` 
+
+Son olarak App.js deki render() metodunu
+``` javascript
+render() {
+    return (
+      <View>
+        <Header headerText={'Ornek Proje'}/>
+        <liste />
+      </View>
+    );
+  }
+``` 
+flex style ekleyin `style={{ flex:1 }}`
+
+``` javascript
+render() {
+    return (
+      <View style={{ flex:1 }}>
+        <Header headerText={'Ornek Proje'}/>
+        <liste />
+      </View>
+    );
+  }
+``` 
