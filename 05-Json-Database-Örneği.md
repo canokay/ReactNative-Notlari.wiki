@@ -177,3 +177,110 @@ renderData() {
     <Detay key={Id} data={responseData} />
   );
 ``` 
+## Post Görünümünü oluşturmak
+
+Postta 3 adet bölüm var.
+
+1. Post Başlığı
+2. Post
+3. Button
+
+15. Bu yüzden 3 adet sub view oluşturuyoruz. 
+### Detay.js
+``` javascript
+const Detay = ({ data }) => {
+  return (
+    <View style={containerStyle}>
+
+      <View style={subContainerStyle}>
+       <Text> Title </Text>
+      </View>
+
+      <View style={subContainerStyle}>
+       <Text> Post </Text>
+      </View>
+
+      <View style={subContainerStyle}>
+        <Text> Button</Text>
+      </View>
+
+      </View>
+
+    );
+};
+``` 
+16. Birden fazla style için const açıyoruz. Style const açıyoruz ve containerStyle, subContainerStyle yazıyoruz.
+``` javascript
+
+const Detay = ({ data }) => {
+  const { containerStyle, subContainerStyle } = styles;
+  return (
+    <View style={containerStyle}>
+
+      <View style={subContainerStyle}>
+      <Text}>{data.title} </Text>
+      </View>
+
+      <View style={subContainerStyle}>
+        
+      </View>
+
+      <View style={subContainerStyle}>
+        
+      </View>
+
+      </View>
+
+    );
+};
+
+const styles = {
+    containerStyle: {
+    borderWidth: 1,
+    borderRadius: 2,
+    borderColor: '#ddd',
+    shadowColor: '#000',
+    shadowOffset: { width: 0, height: 2 },
+    shadowOpacity: 0.1,
+    shadowRadius: 2,
+    elevation: 1,
+    marginLeft: 5,
+    marginRight: 5,
+    marginTop: 10,
+
+  },
+  subContainerStyle: {
+  borderBottomWidth: 1,
+  padding: 5,
+  backgroundColor: '#fff',
+  justifyContent: 'flex-start',
+  flexDirection: 'row',
+  borderColor: '#ddd',
+  position: 'relative'
+}
+}
+``` 
+
+***
+
+## Image Ekleme
+17. Image import edin.
+
+``` javascript
+import { Text, View, Image} from 'react-native';
+``` 
+
+18. Image styelı subview'a ekleyin.
+``` javascript
+ const { containerStyle, subContainerStyle, ImageStyle } = styles;
+  return (
+    <View style={containerStyle}>
+
+      <View style={subContainerStyle}>
+      <Text style={titleStyle}>{data.title} </Text>
+      </View>
+
+      <View style={subContainerStyle}>
+        <Image style={ImageStyle} source={{ uri: data.image }} />
+      </View>
+``` 
