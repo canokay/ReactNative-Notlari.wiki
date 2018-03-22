@@ -263,7 +263,7 @@ const styles = {
 
 ***
 
-## Image Ekleme
+## Image Kısmı
 17. Image import edin.
 
 ``` javascript
@@ -294,7 +294,7 @@ import { Text, View, Image} from 'react-native';
 };
 ``` 
 
-#### Projeyi Run ettiğimizde ekran kaymama sorunu:
+#### 18-2. Projeyi Run ettiğimizde ekran kaymama sorunu:
 
 Yukarıdaki Detay.js Kodlarını Liste.js'e import etmiştik.
 
@@ -327,7 +327,7 @@ return (
       </ScrollView>
 ``` 
 
-Son olarak App.js deki render() metodunu
+18-3. Son olarak App.js deki render() metodunu
 ``` javascript
 render() {
     return (
@@ -350,3 +350,133 @@ render() {
     );
   }
 ``` 
+
+***
+
+## Button Kısmı
+19. Button.js oluşturun
+
+import kısımlarını ekleyin:
+
+``` javascript
+import React from 'react';
+import { Text, TouchableOpacity } from 'react-native';
+``` 
+
+20. const oluşturun.
+``` javascript
+const Button = () => {
+  return (
+    <Text> Satın Al </Text>
+  );
+};
+export default Button;
+``` 
+21. Detay.js ' e import edin.
+### Detay.js
+``` javascript
+import Button from './Button';
+``` 
+
+22. SubView içine Button companenti ekleyin.
+
+``` javascript
+<View style={subContainerStyle}>
+         <Button />
+      </View>
+``` 
+
+``` javascript
+const Detay = ({ data }) => {
+  const { containerStyle, subContainerStyle } = styles;
+  return (
+    <View style={containerStyle}>
+
+      <View style={subContainerStyle}>
+      <Text}>{data.title} </Text>
+      </View>
+
+      <View style={subContainerStyle}>
+        <Image style={ImageStyle} source={{ uri: data.image }} />
+      </View>
+
+      <View style={subContainerStyle}>
+         <Button />
+      </View>
+      </View>
+
+    );
+};
+``` 
+
+## Button Oluşturmak.
+
+23. Button.js'e gidin TouchableOpacity import edin.
+
+### Button.js
+
+``` javascript
+import { Text, TouchableOpacity } from 'react-native';
+``` 
+24. const a ekleyin
+``` javascript
+const Button = () => {
+  return (
+    <TouchableOpacity onPress={onPress}>
+    <Text> Satın Al</Text>
+    </TouchableOpacity>
+  );
+};
+``` 
+24. Style ekleyin:
+``` javascript
+const Button = (}) => {
+  const { buttonStyle, textStyle } = styles;
+  return (
+    <TouchableOpacity onPress={onPress} style={buttonStyle}>
+    <Text style={textStyle}> Satın Al </Text>
+    </TouchableOpacity>
+  );
+};
+
+const styles = {
+  textStyle: {
+      alignSelf: 'center',
+      color: '#007aff',
+      fontSize: 16,
+      fontWeight: '600',
+      paddingTop: 10,
+      paddingBottom: 10
+    },
+    buttonStyle: {
+      flex: 1,
+      alignSelf: 'stretch',
+      backgroundColor: '#fff',
+      borderRadius: 5,
+      borderWidth: 1,
+      borderColor: '#007aff',
+      marginLeft: 5,
+      marginRight: 5
+    }
+};
+``` 
+24-2. Button içindeki yazıyı dynamic hale getirmek (Böylelikle tekrar button yazmayıp tek seferde kullanabilirsiniz):
+
+Butona properyler ekleyin. 
+``` javascript
+const Button = ({ onPress, children }) => {
+  const { buttonStyle, textStyle } = styles;
+  return (
+    <TouchableOpacity onPress={onPress} style={buttonStyle}>
+    <Text style={textStyle}> {children} </Text>
+    </TouchableOpacity>
+  );
+};
+``` 
+
+children nedir?: `<Text> Deneme </Text>` içerisindeki "Deneme" verisini getirir.
+
+25. Detay.js deki button taglerine gelin
+### Detay.js
+
+
