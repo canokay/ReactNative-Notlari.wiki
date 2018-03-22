@@ -478,5 +478,29 @@ children nedir?: `<Text> Deneme </Text>` içerisindeki "Deneme" verisini getirir
 
 25. Detay.js deki button taglerine gelin
 ### Detay.js
+Butona onPress ekleyip child ekleyin.
+``` javascript
+ <View style={subContainerStyle}>
+        <Button onPress={() => console.log('tıklandı')}> SATIN AL! </Button>
+      </View>
+``` 
 
+Bundan sonra `<Button onPress={() => console.log('tıklandı')}> Tagin İçindeki Kısım </Button>` gibi tag yazdığımızda Button.js e gidip Buttona Tagin İçindeki Kısım yazacak.
+
+
+***
+## Buttona tıklanınca URL'ye gitme:
+26. Detay.js e Linking'i import edin.
+
+``` javascript
+import { Text, View, Image, Linking } from 'react-native';
+``` 
+27. Button oClick'e Linking ekleyin
+
+(Çalışma mantığı: Linking.openURL(url) )
+``` javascript
+<View style={subContainerStyle}>
+        <Button onPress={() => Linking.openURL(data.url)}> SATIN AL! </Button>
+      </View>
+``` 
 
