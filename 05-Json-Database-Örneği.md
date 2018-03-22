@@ -118,9 +118,9 @@ render() {
     console.log('gelen data ' + this.state);
     console.log('render');
     return (
-      <ScrollView style={{ marginTop: 5 }}>
+      <View style={{ marginTop: 5 }}>
         {this.renderData()}
-      </ScrollView>
+      </View>
     );
   }
 ``` 
@@ -283,4 +283,46 @@ import { Text, View, Image} from 'react-native';
       <View style={subContainerStyle}>
         <Image style={ImageStyle} source={{ uri: data.image }} />
       </View>
+
+      <View style={subContainerStyle}>
+        
+      </View>
+
+      </View>
+
+    );
+};
+``` 
+
+#### Projeyi Run ettiğimizde ekran kaymama sorunu:
+
+Yukarıdaki Detay.js Kodlarını Liste.js'e import etmiştik.
+
+Liste.js deki render() metoduna gelin 
+
+``` javascript
+render() {
+    console.log('gelen data ' + this.state);
+    console.log('render');
+    return (
+      <View style={{ marginTop: 5 }}>
+        {this.renderData()}
+      </View>
+    );
+  }
+```  
+
+Buradaki View tagini :
+``` javascript
+ <View style={{ marginTop: 5 }}>
+        {this.renderData()}
+      </View>
+``` 
+ScrollView'a çevirin.
+
+``` javascript
+return (
+      <ScrollView style={{ marginTop: 5 }}>
+        {this.renderData()}
+      </ScrollView>
 ``` 
